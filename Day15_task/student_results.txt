@@ -1,0 +1,8 @@
+Student Results
+--------------------
+Students scoring above 50:
+Rahul: 85
+Priya: 78
+Sneha: 95
+
+Average Marks: 67
